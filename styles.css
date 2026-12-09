@@ -2,3 +2,19 @@
 @media(max-width:850px){.header nav{gap:13px}.header nav a{font-size:10px}.twocol{gap:40px}.books{grid-template-columns:repeat(3,1fr)}.books article img{height:250px}.stats div{padding-left:10px;gap:7px}.stats strong{font-size:28px}}
 @media(max-width:650px){.container{width:calc(100% - 36px)}.header{height:66px;padding:0 18px}.toggle{display:block;border:0;background:none;font-size:23px}.header nav{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:15px 22px;box-shadow:0 10px 20px #15243a18;flex-direction:column;align-items:stretch}.header nav.open{display:flex}.header nav a{padding:10px;border-bottom:1px solid #eee;font-size:12px}.hero{padding:75px 0 30px;min-height:600px}.hero h1{font-size:50px;letter-spacing:-2.5px}.hero-foot{gap:12px;flex-wrap:wrap;margin-top:65px}.hero-foot span{font-size:8px}.section{padding:72px 0}.twocol{grid-template-columns:1fr;gap:28px}.section h2{font-size:39px}.stats{grid-template-columns:1fr 1fr;gap:20px;margin-top:50px}.stats div{border:0;padding:0}.heading{display:block}.heading>p{margin-top:15px}.cards{grid-template-columns:1fr 1fr}.cards article{padding:18px;min-height:215px}.cards h3{font-size:15px}.timeline article{grid-template-columns:1fr;gap:8px}.books{grid-template-columns:repeat(2,1fr);gap:25px 14px}.books article img{height:220px;padding:8px}.books h3{font-size:13px}.topics{grid-template-columns:1fr}.email{font-size:18px}.contactbox{padding:20px 16px}.foot{align-items:flex-start;flex-direction:column}.foot span{max-width:320px}}
 @media(max-width:380px){.hero h1{font-size:43px}.cards{grid-template-columns:1fr}.books article img{height:195px}}
+
+/* Industry insight library */
+.insights-intro{max-width:900px;color:#596579;font-size:17px;line-height:1.85;margin:0 0 34px}
+.insight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.insight-grid article{background:#fff;border:1px solid var(--line);padding:26px;min-width:0}
+.insight-grid article:last-child{grid-column:1/-1}
+.insight-grid span{font-size:10px;letter-spacing:1.5px;font-weight:800;color:#a66f38}
+.insight-grid h3{font:800 20px/1.4 Manrope;margin:12px 0 10px;color:var(--ink)}
+.insight-grid p{font-size:15px;line-height:1.8;color:var(--muted);margin:0}
+@media(max-width:680px){
+ .insights-intro{font-size:15px}
+ .insight-grid{grid-template-columns:1fr}
+ .insight-grid article:last-child{grid-column:auto}
+ .insight-grid article{padding:22px}
+ .insight-grid h3{font-size:18px}
+}

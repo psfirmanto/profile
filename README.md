@@ -21,3 +21,6 @@ Review role dates, metrics, and descriptions for accuracy. Add verified Gramedia
 
 ## Optional custom domain
 If you own `paulusfirmanto.com`, configure it in **Settings → Pages → Custom domain** and follow GitHub's DNS instructions.
+
+## Positioning and SEO update
+The homepage is positioned around Paulus S. Firmanto's experience in the Indonesian motorcycle industry. Basic canonical, Open Graph, author, and Person structured-data metadata have been added. The Industry Insights section provides an editorial framework for future articles.
